@@ -16,6 +16,7 @@ This is the Audit for [Homepage](https://ag-dev.fr/).
 | -------------  | ------------- | ------------- | ------------- |
 | 97% | 100% | 100% | 100% |
 
+
 ## ⚡️ Performance 
 ### 🥅 Desktop (97%)
 <details>
@@ -254,7 +255,6 @@ This is the Audit for [Homepage](https://ag-dev.fr/).
   </summary>
 
 - `[aria-*]` attributes match their roles
-- Each ARIA `role` supports a specific subset of `aria-*` attributes. Mismatching these invalidates the `aria-*` attributes. Learn more.
 - `[aria-*]` attributes have valid values
 - `[aria-*]` attributes are valid and not misspelled
 - Buttons have an accessible name
@@ -297,5 +297,56 @@ This is the Audit for [Homepage](https://ag-dev.fr/).
 - `[lang]` attributes have a valid value.
 - `<video>` elements contain a `<track>` element with `[kind="captions"]`.
 - `<video>` elements contain a `<track>` element with `[kind="description"]`.
+
+</details>
+
+
+## 🚸 Best Practices
+### 🥅 Desktop (100%)
+<details>
+  <summary>
+<b>✅ Passed audits (15)</b>
+  </summary>
+
+- Avoids Application Cache.
+- Uses HTTPS.
+- Uses HTTP/2.
+- Uses passive listeners to improve scrolling performance.
+- Avoids `document.write()`.
+- Links to cross-origin destinations are safe.
+- Avoids requesting the geolocation permission on page load.
+- Page has the HTML doctype.
+- Avoids front-end JavaScript libraries with known security vulnerabilities.
+- Detected JavaScript libraries.
+- Avoids requesting the notification permission on page load.
+- Avoids deprecated APIs.
+- Allows users to paste into password fields.
+- No browser errors logged to the console.
+- Displays images with correct aspect ratio.
+
+
+</details>
+
+### 📱 Mobile (100%)
+<details>
+  <summary>
+<b>✅ Passed audits (15)</b>
+  </summary>
+
+- Avoids Application Cache.
+- Uses HTTPS.
+- Uses HTTP/2.
+- Uses passive listeners to improve scrolling performance.
+- Avoids `document.write()`.
+- Links to cross-origin destinations are safe.
+- Avoids requesting the geolocation permission on page load.
+- Page has the HTML doctype.
+- Avoids front-end JavaScript libraries with known security vulnerabilities.
+- Detected JavaScript libraries.
+- Avoids requesting the notification permission on page load.
+- Avoids deprecated APIs.
+- Allows users to paste into password fields.
+- No browser errors logged to the console.
+- Displays images with correct aspect ratio.
 
 </details>
