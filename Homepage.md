@@ -154,3 +154,148 @@ This is the Audit for [Homepage](https://ag-dev.fr/).
 - All text remains visible during webfont loads.
 - Minimize third-party usage.
 </details>
+
+
+## ♿️ Accessibility
+### 🥅 Desktop (100%)
+<details>
+  <summary>
+<b> 👷 Manual check (11)</b>
+</summary>
+
+- The page has a logical tab order ✅
+- Interactive controls are keyboard focusable ✅
+- Interactive elements indicate their purpose and state ✅
+- The user's focus is directed to new content added to the page ✅
+- User focus is not accidentally trapped in a region ✅
+- Custom controls have associated labels ✅
+- Custom controls have ARIA roles ✅
+- Visual order on the page follows DOM order ✅
+- Offscreen content is hidden from assistive technologie.
+- Headings don't skip levels ✅
+- HTML5 landmark elements are used to improve navigation ✅
+
+</details>
+
+<details>
+  <summary>
+<b>✅ Passed audits (9)</b>
+  </summary>
+
+- Buttons have an accessible name.
+- Background and foreground colors have a sufficient contrast ratio.
+- Document has a `<title>` element.
+- `[id]` attributes on the page are unique.
+- `<html>` element has a `[lang]` attribute.
+- `<html>`element has a valid value for its `[lang]` attribute.
+- Lists contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).
+- List items (`<li>`) are contained within `<ul>` or `<ol>` parents elements.
+- `[user-scalable="no"]` is not used in the `<meta name="viewport">` element and the `[maximum-scale]` attribute is not less than 5.
+
+</details>
+
+<details>
+  <summary>
+<b> 🏁 Not applicable (26)</b>
+  </summary>
+
+- `[accesskey]` values are unique.
+- `[aria-*]` attributes match their roles.
+- `[role]`s have all required `[aria-*]` attributes.
+- Elements with an ARIA `[role]` that require children to contain a specific `[role]` have all required children.
+- `[role]`s are contained by their required parent element.
+- `[role]` values are valid.
+- `[aria-*]` attributes have valid values.
+- `[aria-*]` attributes are valid and not misspelled.
+- `<audio>` elements contain a `<track>` element with `[kind="captions"]`.
+- The page contains a heading, skip link, or landmark region.
+- `<dl>`'s contain only properly-ordered `<dt>` and `<dd>` groups, `<script>` or `<template>` elements.
+- Definition list items are wrapped in `<dl>` elements.
+- `<frame> or <iframe>` elements have a title.
+- Image elements have `[alt]` attributes.
+- `<input type="image">` elements have `[alt]` text.
+- Form elements have associated labels.
+- Presentational `<table>` elements avoid using `<th>`, `<caption>` or the `[summary]` attribute.
+- Links have a discernible name.
+- The document does not use `<meta http-equiv="refresh">`.
+- `<object>` elements have `[alt]` text.
+- No element has a `[tabindex]` value greater than 0.
+- Cells in a `<table>` element that use the `[headers]` attribute refer to table cells within the same table.
+- `<th>` elements and elements with `[role="columnheader"/"rowheader"]` have data cells they describe.
+- `[lang]` attributes have a valid value.
+- `<video>` elements contain a `<track>` element with `[kind="captions"]`.
+- `<video>` elements contain a `<track>` element with `[kind="description"]`.
+
+</details>
+
+### 📱 Mobile (100%)
+<details>
+  <summary>
+<b> 👷 Manual check (11)</b>
+</summary>
+
+- The page has a logical tab order ✅
+- Interactive controls are keyboard focusable ✅
+- Interactive elements indicate their purpose and state ✅
+- The user's focus is directed to new content added to the page ✅
+- User focus is not accidentally trapped in a region ✅
+- Custom controls have associated labels ✅
+- Custom controls have ARIA roles ✅
+- Visual order on the page follows DOM order ✅
+- Offscreen content is hidden from assistive technologie.
+- Headings don't skip levels ✅
+- HTML5 landmark elements are used to improve navigation ✅
+
+</details>
+
+<details>
+  <summary>
+<b>✅ Passed audits (10)</b>
+  </summary>
+
+- `[aria-*]` attributes match their roles
+- Each ARIA `role` supports a specific subset of `aria-*` attributes. Mismatching these invalidates the `aria-*` attributes. Learn more.
+- `[aria-*]` attributes have valid values
+- `[aria-*]` attributes are valid and not misspelled
+- Buttons have an accessible name
+- Background and foreground colors have a sufficient contrast ratio
+- Document has a `<title>` element
+- `[id]` attributes on the page are unique
+- `<html>` element has a `[lang]` attribute
+- `<html>` element has a valid value for its `[lang]` attribute
+- `[user-scalable="no"]` is not used in the `<meta name="viewport">` element and the `[maximum-scale]` attribute is not less than 5.
+
+</details>
+
+<details>
+  <summary>
+<b> 🏁 Not applicable (25)</b>
+  </summary>
+
+- `[accesskey]` values are unique.
+- `[role]`s have all required `[aria-*]` attributes.
+- Elements with an ARIA `[role]` that require children to contain a specific `[role]` have all required children.
+- `[role]`s are contained by their required parent element.
+- `[role]` values are valid.
+- `<audio>` elements contain a `<track>` element with `[kind="captions"]`.
+- The page contains a heading, skip link, or landmark region.
+- `<dl>`'s contain only properly-ordered `<dt>` and `<dd>` groups, `<script>` or `<template>` elements.
+- Definition list items are wrapped in `<dl>` elements.
+- `<frame> or <iframe>` elements have a title.
+- Image elements have `[alt]` attributes.
+- `<input type="image">` elements have `[alt]` text.
+- Form elements have associated labels.
+- Presentational `<table>` elements avoid using `<th>`, `<caption>` or the `[summary]` attribute.
+- Links have a discernible name.
+- Lists contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).
+- List items (`<li>`) are contained within `<ul>` or `<ol>` parent elements
+- The document does not use `<meta http-equiv="refresh">`.
+- `<object>` elements have `[alt]` text.
+- No element has a `[tabindex]` value greater than 0.
+- Cells in a `<table>` element that use the `[headers]` attribute refer to table cells within the same table.
+- `<th>` elements and elements with `[role="columnheader"/"rowheader"]` have data cells they describe.
+- `[lang]` attributes have a valid value.
+- `<video>` elements contain a `<track>` element with `[kind="captions"]`.
+- `<video>` elements contain a `<track>` element with `[kind="description"]`.
+
+</details>
